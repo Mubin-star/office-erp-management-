@@ -1,0 +1,8 @@
+{
+  "name": "System Analysis and Design of an ERP-Based Office Management System",
+  "description": "University software engineering specification portal detailing domain architecture, database schemas, UML diagrams, and full-stack coding details for an ERP-based office management system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
